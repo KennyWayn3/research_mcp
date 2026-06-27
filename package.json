@@ -1,0 +1,40 @@
+{
+  "name": "mcp-premium-research",
+  "version": "1.0.0",
+  "description": "Premium MCP server for AI agent web research - search, scrape, extract with built-in billing",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js",
+    "railway": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "prepublish": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.8.0",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "zod": "^3.24.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  },
+  "keywords": [
+    "mcp",
+    "ai",
+    "agent",
+    "web-research",
+    "search",
+    "scraping",
+    "billing"
+  ],
+  "license": "MIT"
+}
